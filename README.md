@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 05-12-2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -45,8 +45,22 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="1079" height="615" alt="Screenshot 2026-12-05 192251" src="https://github.com/user-attachments/assets/f645882f-7674-452b-88d0-4435f5c2367c" />
+
+<img width="1065" height="580" alt="Screenshot 2026-12-05 192300" src="https://github.com/user-attachments/assets/51b63c4a-647f-4400-9c6a-9f466aa4eee4" />
+
+<img width="1081" height="601" alt="Screenshot 2026-12-05 192308" src="https://github.com/user-attachments/assets/52b4653d-5716-4de5-b355-d988b414f5ab" />
+
+<img width="1063" height="595" alt="Screenshot 2026-12-05 192321" src="https://github.com/user-attachments/assets/044ba6fd-f0d6-4cbf-b5ac-cd66439b9031" />
+
+<img width="1064" height="559" alt="Screenshot 2026-12-05 192331" src="https://github.com/user-attachments/assets/ae364755-7ff8-4b0c-9c5d-349a9e9a375b" />
+
+<img width="1067" height="605" alt="Screenshot 2026-12-05 192339" src="https://github.com/user-attachments/assets/0bccb26b-f22e-457c-835d-84df4ffe217a" />
+
+
+
+### Name: Cheranraj MD
+### Register Number: 26013124
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
